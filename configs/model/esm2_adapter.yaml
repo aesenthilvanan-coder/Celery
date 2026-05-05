@@ -1,0 +1,4 @@
+esm2:
+  model_size: "35M"
+  freeze_backbone: true
+  lora_rank: 16

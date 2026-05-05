@@ -1,0 +1,15 @@
+cell_type: intestinal_epithelial
+oncogenic_sensors:
+  - APC_loss
+  - CTNNB1_active
+  - KRAS_G12D
+  - NFKB1_hyperactive
+  - SMAD4_loss
+healthy_state_markers:
+  - EPCAM
+  - LGR5
+  - OLFM4
+  - CDH1
+activity_window_hours: [2, 4]
+cofactor: EPCAM
+delivery_route: oral_acid_resistant_nanocapsule

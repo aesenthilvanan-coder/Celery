@@ -1,0 +1,11 @@
+inference:
+  cell_type: generic
+  n_candidates: 32
+  temperature: 0.8
+  top_p: 0.9
+  oncogenic_sensors: []
+  healthy_state_markers:
+    - GAPDH
+  activity_window_hours: [6, 12]
+  cofactor: generic
+  delivery_route: IV_default

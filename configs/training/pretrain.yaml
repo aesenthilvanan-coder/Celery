@@ -1,0 +1,10 @@
+adversarial_training:
+  generator_lr: 1.0e-4
+  discriminator_lr: 4.0e-4
+  lr_ratio: 4
+  batch_size: 32
+  max_epochs: 20
+  warmup_steps: 1000
+  output_dir: checkpoints/pretrain
+  # Build with: python scripts/preprocess_all.py --h5ad ... --fasta ... --cell-type ... --output ...
+  batches_path: data/processed/training_batches.pt

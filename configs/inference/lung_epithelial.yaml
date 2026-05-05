@@ -1,0 +1,4 @@
+inference:
+  cell_type: lung_epithelial
+  n_candidates: 48
+  temperature: 0.8

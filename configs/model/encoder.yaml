@@ -1,0 +1,17 @@
+scrna_encoder:
+  n_genes: 3000
+  embed_dim: 256
+  context_dim: 256
+  n_heads: 8
+  n_layers: 6
+  n_experts: 8
+  dropout: 0.1
+
+proteomics_encoder:
+  n_genes: 3000
+  embed_dim: 256
+  context_dim: 256
+
+cell_state_fusion:
+  fusion_dim: 512
+  dropout: 0.1

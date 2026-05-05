@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Environment
+.env
+.venv/
+venv/
+
+# ML artifacts
+wandb/
+checkpoints/*.pt
+checkpoints/**/*.pt
+!checkpoints/.gitkeep
+
+# Data — download via scripts/download_data.py
+data/raw/
+data/processed/
+data/E-MTAB-5061/
+data/keratinocyte_run/
+data/*.h5ad
+data/*.h5
+
+# Outputs
+outputs/
+
+# OS / tools
+.DS_Store
+.claude/

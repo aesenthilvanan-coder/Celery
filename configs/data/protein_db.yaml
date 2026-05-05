@@ -1,0 +1,3 @@
+protein_db:
+  source: swissprot
+  max_sequences: 100000

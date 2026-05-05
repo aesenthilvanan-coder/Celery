@@ -1,0 +1,5 @@
+scrna:
+  min_cells: 200
+  min_genes: 500
+  target_n_cells: 5000
+  n_highly_variable_genes: 3000

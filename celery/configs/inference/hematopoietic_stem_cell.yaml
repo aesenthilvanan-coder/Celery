@@ -1,0 +1,15 @@
+cell_type: hematopoietic_stem_cell
+oncogenic_sensors:
+  - BCR_ABL
+  - FLT3_ITD
+  - MYC
+  - NPM1_mutant
+  - IDH1_R132H
+healthy_state_markers:
+  - CD34
+  - CD38_low
+  - MLLT3
+  - HLF
+activity_window_hours: [12, 24]
+cofactor: CD34
+delivery_route: IV_bone_marrow_targeted

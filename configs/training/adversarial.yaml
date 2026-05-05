@@ -1,0 +1,32 @@
+adversarial_training:
+  generator_lr: 1.0e-4
+  discriminator_lr: 4.0e-4
+  lr_ratio: 4
+  beta1: 0.0
+  beta2: 0.99
+  # WGAN-GP on discrete tokens is not implemented; keep at 0 or training will raise.
+  gradient_penalty_weight: 0.0
+  batch_size: 32
+  max_epochs: 2
+  warmup_steps: 2
+  output_dir: "checkpoints"
+
+  discriminators:
+    - name: "OncologyDiscriminator"
+      weight: 2.0
+    - name: "StructuralDiscriminator"
+      weight: 1.5
+    - name: "ConstitutiveActivityDiscriminator"
+      weight: 2.0
+
+  safety_gate:
+    enabled: true
+    min_safety_score: 0.85
+    block_below_threshold: true
+
+  early_stopping:
+    monitor: "val_safety_score"
+    patience: 20
+    min_delta: 0.001
+
+  batches_path: data/processed/training_batches.pt
